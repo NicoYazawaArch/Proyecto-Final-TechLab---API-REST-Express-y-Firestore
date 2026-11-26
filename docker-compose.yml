@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    container_name: techlab-api
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

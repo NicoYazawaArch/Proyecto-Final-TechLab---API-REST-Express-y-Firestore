@@ -1,0 +1,27 @@
+{
+  "name": "proyecto-final-techlab",
+  "version": "1.0.0",
+  "description": "API REST para administración de productos con Express, JWT y Firebase Firestore",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "express",
+    "firebase",
+    "firestore",
+    "jwt",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "firebase": "^10.14.1",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
